@@ -7,8 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class JobportApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(JobportApplication.class, args);
+        SpringApplication.run(JobportApplication.class, args);
 	}
-
 }
 
